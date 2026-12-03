@@ -49,7 +49,7 @@ title: '${title}'
 subtitle: null
 description: ''
 excerpt: null
-tags: ['React']
+tags: []
 relatedPostsSlugs: []
 ---
 `.trim()
