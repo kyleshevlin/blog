@@ -11,6 +11,8 @@ relatedPostsSlugs: []
 
 import { Button } from '../../../components/Button'
 import { Card1, Card2, CardWithChildren, CardWithSlotsExample } from './_Cards'
+import thisIsFineFireGif from './images/this-is-fine-fire.gif'
+import thisIsFineFireStatic from './images/this-is-fine-fire.jpg'
 
 A couple years back, I came up with what I hope is a clever name to a common problem I see in React components, but I never took the time to write about it. I call it YAP (Yet Another Prop) Syndrome, and once you recognize it, you'll see it every where.
 
@@ -65,8 +67,8 @@ This is probably fine.
 <div class="my-8 flex justify-center">
   <Gif
     alt="Cartoon dog sits at a table sipping coffee while the entire room is on fire and filling with smoke, calmly saying, 'This is fine.'"
-    gifSrc="/images/this-is-fine-fire.gif"
-    staticSrc="/images/this-is-fine-fire.jpg"
+    gifSrc={thisIsFineFireGif}
+    staticSrc={thisIsFineFireStatic}
   />
 </div>
 

@@ -1,3 +1,5 @@
+import type { ImageSource } from '../types'
+
 export function toSlug(str: string) {
   return str.split(' ').join('-').toLowerCase()
 }
@@ -112,4 +114,8 @@ export function toHSLA(
   alpha = 1,
 ) {
   return `hsla(${hue} ${saturation}% ${luminosity}% / ${alpha})`
+}
+
+export function toImageSrc(source: ImageSource) {
+  return typeof source === 'string' ? source : source.src
 }

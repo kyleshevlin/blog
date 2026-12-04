@@ -1,9 +1,12 @@
 ---
+import type { ImageSource } from '../types'
+import { toImageSrc } from '../utils'
+
 interface Props {
   alt?: string
   caption?: string
   invertable?: boolean
-  src: string
+  src: ImageSource
   title?: string
 }
 
@@ -14,7 +17,7 @@ const { alt, caption, invertable = false, src, title } = Astro.props
   class="flex flex-col border-2 border-gray-100 shadow-lg dark:border-gray-800"
 >
   <div class={`row justify-center ${invertable && 'dark:invert'}`}>
-    <img class="block" alt={alt} src={src} title={title} />
+    <img class="block" alt={alt} src={toImageSrc(src)} title={title} />
   </div>
 
   {

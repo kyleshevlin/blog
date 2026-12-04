@@ -1,8 +1,11 @@
 ---
+import type { ImageSource } from '../types'
+import { toImageSrc } from '../utils'
+
 interface Props {
   alt: string
-  gifSrc: string
-  staticSrc?: string
+  gifSrc: ImageSource
+  staticSrc?: ImageSource
 }
 
 const { alt, gifSrc, staticSrc } = Astro.props
@@ -11,8 +14,11 @@ const { alt, gifSrc, staticSrc } = Astro.props
 <picture class="flex justify-center">
   {
     staticSrc && (
-      <source srcset={staticSrc} media="(prefers-reduced-motion: reduce)" />
+      <source
+        srcset={toImageSrc(staticSrc)}
+        media="(prefers-reduced-motion: reduce)"
+      />
     )
   }
-  <img srcset={gifSrc} alt={alt} />
+  <img srcset={toImageSrc(gifSrc)} alt={alt} />
 </picture>

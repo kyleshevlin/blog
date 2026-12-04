@@ -9,6 +9,16 @@ tags: ['JavaScript', 'Computer Science']
 relatedPostsSlugs: []
 ---
 
+import complement from './images/Complement.jpg'
+import difference from './images/Difference.jpg'
+import disjoint from './images/Disjoint.jpg'
+import intersection from './images/Intersection.jpg'
+import set from './images/Set.jpg'
+import setUniverse from './images/Set+Universe.jpg'
+import subsetSuperset from './images/Subset+Superset.jpg'
+import symmetricDifference from './images/Symmetric_Difference.jpg'
+import union from './images/Union.jpg'
+
 I find Sets and set theory to be a fascinating concept, both in the abstract <Marker content="As a mathematical and philosophical concept." /> and in the concrete <Marker content="I enjoy using them in JavaScript" />, and one that I find more and more useful as time goes on. I've wanted to write an introductory post on the topic for a while now and hope it might inspire a similar interest in Sets for you.
 
 ### What is a Set?
@@ -24,7 +34,7 @@ Throughout the rest of this post, I will be using drawings to aid in my explanat
 <Image
   invertable
   alt="A circle representing a 'set', filled in with color"
-  src="/images/set-theory/Set.jpg"
+  src={set}
 />
 
 It is important to note that Sets often exist within a universe:
@@ -32,7 +42,7 @@ It is important to note that Sets often exist within a universe:
 <Image
   invertable
   alt="A circle representing a 'set', surrounded by a square representing the 'universe' the set lives in"
-  src="/images/set-theory/Set+Universe.jpg"
+  src={setUniverse}
 />
 
 ### Sets interacting with other Sets
@@ -46,7 +56,7 @@ The union of Set A and Set B is the Set containing _all_ the elements from Set A
 <Image
   invertable
   alt="Two slightly overlapping circles, all filled in with color"
-  src="/images/set-theory/Union.jpg"
+  src={union}
 />
 
 ```javascript
@@ -69,7 +79,7 @@ The intersection of Set A and Set B is the Set containing the elements in Set A 
 <Image
   invertable
   alt="Two slightly overlapping circles, only the overlap is colored in"
-  src="/images/set-theory/Intersection.jpg"
+  src={intersection}
 />
 
 ```javascript
@@ -93,7 +103,7 @@ The difference of Set A and Set B is the Set containing all the elements from Se
 <Image
   invertable
   alt="Two slightly overlapping circles, only the left circle, minus the overlap, is colored in"
-  src="/images/set-theory/Difference.jpg"
+  src={difference}
 />
 
 ```javascript
@@ -119,7 +129,7 @@ The symmetric difference of Set A and Set B is the Set containing all the elemen
 <Image
   invertable
   alt="Two slightly overalapping circles, everything but the overlap is colored in"
-  src="/images/set-theory/Symmetric_Difference.jpg"
+  src={symmetricDifference}
 />
 
 ```javascript
@@ -151,7 +161,7 @@ The complement of a Set A is the Set containing all of the elements _not_ in Set
 <Image
   invertable
   alt="Two adjacent universe squares with the same circle as a set inside each. In the first, the set is colored in, in the second, everything in the universe except for the set is colored in"
-  src="/images/set-theory/Complement.jpg"
+  src={complement}
 />
 
 For example, the symmetric difference of Set A and Set B is equivalent to the complement of the intersection of Set A and Set B. We can figure this out by first creating the union of Set A and Set B, then their intersection, and then getting the difference of those two results.
@@ -169,7 +179,7 @@ Set A is a subset of Set B if every element of Set A is in Set B.
 <Image
   invertable
   alt="Two concentric circles, one containing the other, colored different colors. Set A is fully inside Set B, and thus A is a subset of B, and B is a superset of A"
-  src="/images/set-theory/Subset+Superset.jpg"
+  src={subsetSuperset}
 />
 
 We can make use of `Array.prototype.every` to help us with this one.
@@ -197,7 +207,7 @@ Set A and Set B are considered disjointed if they share no elements.
 <Image
   invertable
   alt="Two circles with no overlap"
-  src="/images/set-theory/Disjoint.jpg"
+  src={disjoint}
 />
 
 Another way to think about disjointed sets is that their intersection is the empty set, and therefore has a `size` of `0`. We can use that to determine if two sets are disjointed or not.

@@ -11,6 +11,8 @@ relatedPostsSlugs: ['refactor-is-not-a-scary-word']
 
 import Image from '../../../components/Image.astro'
 import { ExampleButton, ExampleButtonWithVariant } from './_components'
+import changingBaseForPr from './images/changing-base-for-pr.jpg'
+import gitDiff from './images/git-diff.jpg'
 
 If you've followed me for any significant amount of time, then you might know that [Refactoring by Martin Fowler](https://martinfowler.com/books/refactoring.html) is the most influential book on writing software I have ever read. It fundamentally changed my approach towards writing code.
 
@@ -221,7 +223,7 @@ Up to now, all of this work has been the same, but we need to make a key change 
 
 <div class="my-8">
   <Image
-    src="/images/git-workflow/changing-base-for-pr.jpg"
+    src={changingBaseForPr}
     alt="The Github PR interface with a circle and arrow pointing to the dropdown you would use to change the base for a PR."
     caption="Change the base to your refactoring branch"
   />
@@ -231,7 +233,7 @@ Take a look at the "Files Changed" tab when we do. Notice, only the changes we'v
 
 <div class="my-8">
   <Image
-    src="/images/git-workflow/git-diff.jpg"
+    src={gitDiff}
     alt="The git diff in the PR of our addition"
     caption="Notice the small diff because we changed the base"
   />

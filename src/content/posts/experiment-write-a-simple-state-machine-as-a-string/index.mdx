@@ -17,6 +17,10 @@ relevantCourseNickname: 'xstate'
 ---
 
 import LightBulb from './_LightBulb'
+import firstTest from './images/first-test.jpg'
+import lightBulbGraph from './images/lightBulbGraph.png'
+import secondTest from './images/second-test.jpg'
+import thirdTest from './images/third-test.jpg'
 
 Near the end of last year, I was doing prep work for my first workshop on state machines. In my research, I came across this simple, but effective graph editor: [https://csacademy.com/app/graph_editor/](https://csacademy.com/app/graph_editor/).
 
@@ -34,7 +38,7 @@ Which generates this graph image:
 <Image
   invertable
   alt="Mathematical graph of a light bulb's states"
-  src="/images/state-machine-string/lightBulbGraph.png"
+  src={lightBulbGraph}
 />
 
 I was blown away. A graph can be represented simply as a string if you followed a few rules. This got me thinking, "Can I do the same for a state machine?" Turns out you can.
@@ -97,7 +101,7 @@ function statechart(string) {
 <div class="my-8">
   <Image
     alt="First test run, all tests passing"
-    src="/images/state-machine-string/first-test.jpg"
+    src={firstTest}
   />
 </div>
 
@@ -136,7 +140,7 @@ function statechart(string) {
 <div class="my-8">
   <Image
     alt="Second test run, all tests passing"
-    src="/images/state-machine-string/second-test.jpg"
+    src={secondTest}
   />
 </div>
 
@@ -233,7 +237,7 @@ function statechart(string) {
 <div class="my-8">
   <Image
     alt="Third test run, all tests passing"
-    src="/images/state-machine-string/third-test.jpg"
+    src={thirdTest}
   />
 </div>
 

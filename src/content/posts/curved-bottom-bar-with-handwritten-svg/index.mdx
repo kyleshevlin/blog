@@ -10,6 +10,7 @@ relatedPostsSlugs: ['parametric-design']
 ---
 
 import { CURVED_TAB_BAR_D, Shape } from './_components.tsx'
+import venmoExample from './images/venmo_example.jpg'
 
 I'm building my first full React Native app right now for a client and ran into a challenging problem right away. There's a trend in native apps for the bottom tab bar to have a cutout for a larger circular action button right in the middle. I've seen it called the "curved bottom bar" in my research. To make it clear what I'm talking about, let me share the first example I found on my phone, which was from Venmo:
 
@@ -17,7 +18,7 @@ I'm building my first full React Native app right now for a client and ran into 
   <div class="max-w-[420px]">
     <Image
       alt="The Venmo bottom bar with the curved cutout for a giant blue button with the Venmo V in it."
-      src="/images/venmo_example.jpg"
+      src={venmoExample}
     />
   </div>
 </div>
