@@ -1,4 +1,5 @@
 ---
+import { MAIN_CONTENT_ID } from '../constants'
 import CourseAds from './CourseAds.astro'
 import { NewsletterSignup } from './NewsletterSignup'
 
@@ -11,7 +12,14 @@ const { courseNickname, showCourseAds = true } = Astro.props
 ---
 
 <div class="flex flex-col gap-12 2xl:grid 2xl:grid-cols-[80ch_auto] 2xl:gap-24">
-  <main class="">
+  {
+    /*
+    tabindex="-1" makes <main> programmatically focusable so the skip link
+    moves keyboard focus here, not just the scroll position. It stays out of
+    the tab order, so suppressing the outline is safe.
+  */
+  }
+  <main class="focus:outline-none" id={MAIN_CONTENT_ID} tabindex="-1">
     <slot />
   </main>
 
