@@ -2,6 +2,7 @@
 import Container from '../components/Container.astro'
 import Footer from '../components/Footer.astro'
 import Header from '../components/Header.astro'
+import SkipLink from '../components/SkipLink.astro'
 import '../styles/globals.css'
 import '../styles/fonts.css'
 import FootnoteDisplay from '../components/FootnoteDisplay.astro'
@@ -102,6 +103,8 @@ const sanitizedDescription = description ? sanitize(description) : undefined
   <body
     class="relative flex min-h-full flex-col bg-white leading-chill text-gray-900 dark:bg-gray-900 dark:text-gray-50"
   >
+    <SkipLink />
+
     <!-- Google Tag Manager (noscript) -->
     <noscript>
       <iframe
