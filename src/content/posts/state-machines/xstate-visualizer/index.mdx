@@ -23,7 +23,7 @@ The XState Visualizer allows you to _see_ your state machine in action, which mi
 
 Open up the XState Visualizer in another tab with this link: [https://statecharts.github.io/xstate-viz/](https://statecharts.github.io/xstate-viz/). You'll see an example of a stop light in the visualizer by default. On the left, is the graphical representation, and on the right is the code to produce that representation.
 
-![](/images/xstate_visualizer_init.png)
+![](./images/xstate_visualizer_init.png)
 
 On the left, each "box" represents one of our states. The initial state is indicated by the "dot and arrow" you see pointing to the "green" state. The highlighted state (indicated by the blue color), is the state the machine is currently in. The buttons inside each box will trigger the event with that name, and move it into the state it points to with the arrow. Give it a try.
 
@@ -31,7 +31,7 @@ Clicking the "TIMER" button will move the state to "yellow". Notice that the sta
 
 Another way to trigger events in the visualizer is manually in the "State" tab in the panel on the right. Click into the State tab, and you should see several items: Value, Context, Actions. At the bottom of the tab is an area for Events, where you can write your own and trigger them with the "Send Event" button. Since the light machine only has one event, try sending the `TIMER` event and watch the state update.
 
-![](/images/state_tab_open.png)
+![](./images/state_tab_open.png)
 
 Just like clicking the event buttons inside our state boxes, sending events manually also updates the state. I'll discuss the extra parts of this tab, **context** and **actions**, soon.
 

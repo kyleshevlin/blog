@@ -1,14 +1,16 @@
 ---
+import type { ImageSource } from '../types'
+import { toImageSrc } from '../utils'
 import ShiftBy from './ShiftBy.astro'
 
 type Props = {
   authorHandle?: string
   authorName: string
   authorProfile?: string
-  avatarUrl?: string
+  avatarUrl?: ImageSource
   content: string
   date?: string
-  postImageUrl?: string
+  postImageUrl?: ImageSource
   postImageAlt?: string
 }
 
@@ -45,7 +47,7 @@ const authorWrapProps = authorProfile
             <img
               alt={authorName}
               class="h-10 w-10 rounded-full"
-              src={avatarUrl}
+              src={toImageSrc(avatarUrl)}
             />
           </AuthorWrap>
         </ShiftBy>
@@ -79,7 +81,11 @@ const authorWrapProps = authorProfile
 
       {
         postImageUrl && (
-          <img alt={postImageAlt} class="rounded-lg" src={postImageUrl} />
+          <img
+            alt={postImageAlt}
+            class="rounded-lg"
+            src={toImageSrc(postImageUrl)}
+          />
         )
       }
     </div>

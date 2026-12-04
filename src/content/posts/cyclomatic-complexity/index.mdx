@@ -15,6 +15,12 @@ relatedPostsSlugs:
 relevantCourseNickname: 'dsa'
 ---
 
+import image2LargeGroups from './images/2-large-groups.jpg'
+import manyCycles from './images/many-cycles.jpg'
+import manyGroups from './images/many-groups.jpg'
+import nodes from './images/nodes.jpg'
+import twoCycles from './images/two-cycles.jpg'
+
 I'm not sure when I first learned about "cyclomatic complexity". It's such an academic term that you can practically smell a classroom or library when you read or hear it. If I had understood the concept earlier in my career, I don't think I would have given it much thought.
 
 "I've got buttons to put on these web pages. Who cares about cycles? What the heck is a cycle anyways?!" a younger, more naive Kyle may have exclaimed.
@@ -50,7 +56,7 @@ Another way to describe this function is that it takes 2 cycles through it to to
 <Image
   invertable
   alt="A program with 2 branches"
-  src="/images/complexity/two-cycles.jpg"
+  src={twoCycles}
 />
 
 Let's take a look at a far more complex example. This is known as the "Gilded Rose" kata <Marker content="A &quot;kata&quot; is a martial arts training exercise. It has been co-opted to describe coding exercises. It's probably why we can't get rid of the term &quot;coding ninjas.&quot;" />. You can Google it and find solutions to it all over <Marker content="And I recommend you do. I think it would be a good use of your time" />. I was once given a take home exercise that was basically this kata adjusted for items the company worked with. It looks like this:
@@ -179,7 +185,7 @@ Every program has a minimum level of overall complexity that is required to exis
 <Image
   invertable
   alt="A collection of nodes"
-  src="/images/complexity/nodes.jpg"
+  src={nodes}
 />
 
 Now, we cannot reduce `X` without changing the observable behavior of the program. If our program has even `X - 1` nodes, it will not be the same program anymore. However, we are allowed to group the nodes of `X` (these would typically be functions, classes, modules, etc.). _How_ we group them matters.
@@ -189,7 +195,7 @@ We might group them in two big groups where the average complexity of our groups
 <Image
   invertable
   alt="Same collection of nodes in 2 groups"
-  src="/images/complexity/2-large-groups.jpg"
+  src={image2LargeGroups}
 />
 
 We also might group our nodes in many small groups, where the average complexity of those groups is very low.
@@ -197,7 +203,7 @@ We also might group our nodes in many small groups, where the average complexity
 <Image
   invertable
   alt="Same collection of nodes in many small groups"
-  src="/images/complexity/many-groups.jpg"
+  src={manyGroups}
 />
 
 Regardless of how we group the nodes of our program, the overall number of nodes, and therefore the overall complexity of the system, remains as the value `X`. What _does_ change is the **average complexity per group**. Understanding this is the starting point to managing complexity more purposefully in our programs.
@@ -221,7 +227,7 @@ I think the most common reason to allow a part of a program to have a high level
 <Image
   invertable
   alt="A program with a single input, single condition, and many outputs"
-  src="/images/complexity/many-cycles.jpg"
+  src={manyCycles}
 />
 
 The reason this makes sense is that the condition and mapping to appropriate results has to happen _somewhere_ in our program. It might as well be in an _isolated_ and _encapsulated_ place. That place should often be a well named (and tested) function that only handles a single part of our program.
