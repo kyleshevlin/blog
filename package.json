@@ -48,7 +48,7 @@
     "astro": "^4.1.2",
     "firebase": "^9.23.0",
     "lodash.debounce": "^4.0.8",
-    "markdown-it": "^14.0.0",
+    "markdown-it": "^14.3.3",
     "nanostores": "^0.9.5",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
