@@ -18,13 +18,13 @@ export function Example() {
       </div>
 
       <div
-        className="rounded bg-gray-100 p-4 font-sans text-white dark:bg-gray-800"
+        className="rounded-sm bg-gray-100 p-4 font-sans text-white dark:bg-gray-800"
         style={{ height: `${height}rem` }}
       >
         <div className="flex min-h-full flex-col gap-2">
-          <header className="rounded bg-accent p-4">Header</header>
-          <main className="grow rounded bg-accent p-4">Main</main>
-          <footer className="rounded bg-accent p-4">Footer</footer>
+          <header className="rounded-sm bg-accent p-4">Header</header>
+          <main className="grow rounded-sm bg-accent p-4">Main</main>
+          <footer className="rounded-sm bg-accent p-4">Footer</footer>
         </div>
       </div>
     </div>

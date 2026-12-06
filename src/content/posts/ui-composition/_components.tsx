@@ -10,7 +10,7 @@ export function Card({ children }: { children: React.ReactNode }) {
 
 Card.Wrap = function Wrap({ children }: { children: React.ReactNode }) {
   return (
-    <div className="max-w-[50ch] rounded border-2 border-gray-300 shadow-[8px_8px] shadow-accent dark:bg-gray-800">
+    <div className="max-w-[50ch] rounded-sm border-2 border-gray-300 shadow-[8px_8px] shadow-accent dark:bg-gray-800">
       {children}
     </div>
   )

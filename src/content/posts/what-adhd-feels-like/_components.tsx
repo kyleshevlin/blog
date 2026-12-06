@@ -188,13 +188,13 @@ export function TestYourMight({
   }, [state.status])
 
   return (
-    <div className="stack items-center gap-4 rounded border-2 border-gray-200 p-6 shadow-md dark:border-slate-700">
+    <div className="stack items-center gap-4 rounded-sm border-2 border-gray-200 p-6 shadow-md dark:border-slate-700">
       <div className="stack items-center gap-1">
         <div className="font-sans text-lg font-bold">Test Your Focus</div>
         <div className="font-sans text-sm">{subtitle}</div>
       </div>
       <div
-        className="relative w-[50px] rounded border-2 border-gray-300 dark:border-slate-700"
+        className="relative w-[50px] rounded-sm border-2 border-gray-300 dark:border-slate-700"
         style={{ height: METER_HEIGHT }}
       >
         <div

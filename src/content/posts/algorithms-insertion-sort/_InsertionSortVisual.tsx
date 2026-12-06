@@ -97,7 +97,7 @@ export function InsertionSortVisual({ fps = 15 }: { fps?: number }) {
   }, [fps, playState, tick])
 
   return (
-    <div className="flex flex-col gap-8 rounded border-2 border-gray-200 p-4">
+    <div className="flex flex-col gap-8 rounded-sm border-2 border-gray-200 p-4">
       <div className="flex items-baseline justify-between">
         <div className="font-sans">
           <div>Comparisons: {count}</div>
@@ -105,11 +105,11 @@ export function InsertionSortVisual({ fps = 15 }: { fps?: number }) {
           <div className="flex gap-4 text-sm">
             <div className="flex items-baseline gap-2">
               <div>i</div>
-              <div className="h-3 w-3 rounded-sm bg-accent" />
+              <div className="h-3 w-3 rounded-xs bg-accent" />
             </div>
             <div className="flex items-baseline gap-2">
               <div>j</div>
-              <div className="h-3 w-3 rounded-sm bg-contra" />
+              <div className="h-3 w-3 rounded-xs bg-contra" />
             </div>
           </div>
         </div>

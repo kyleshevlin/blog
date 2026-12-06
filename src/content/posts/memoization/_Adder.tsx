@@ -39,7 +39,7 @@ export default function Adder() {
       {result !== null && <div className="font-sans">Result: {result}</div>}
 
       {cacheHit && (
-        <div className="rounded bg-accent px-4 py-2 font-sans text-white">
+        <div className="rounded-sm bg-accent px-4 py-2 font-sans text-white">
           Cache was hit!
         </div>
       )}

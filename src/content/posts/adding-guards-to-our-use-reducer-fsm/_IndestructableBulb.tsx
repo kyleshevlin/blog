@@ -98,7 +98,7 @@ export default function IndestructableBulb() {
   const { current, data } = state
 
   return (
-    <div className="flex flex-col gap-4 rounded border-2 border-accent p-8">
+    <div className="flex flex-col gap-4 rounded-sm border-2 border-accent p-8">
       <h4 className="text-center font-sans">Indestructable Bulb</h4>
 
       <div className="flex justify-center">

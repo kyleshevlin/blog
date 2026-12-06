@@ -6,7 +6,7 @@ export function Wrap({ children }: { children: React.ReactNode }) {
 
 export function Canvas({ children }: { children: React.ReactNode }) {
   return (
-    <div className="relative h-[300px] w-full overflow-hidden rounded border-2 border-gray-300 dark:border-gray-700">
+    <div className="relative h-[300px] w-full overflow-hidden rounded-sm border-2 border-gray-300 dark:border-gray-700">
       {children}
     </div>
   )

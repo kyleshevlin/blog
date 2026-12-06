@@ -65,7 +65,7 @@ function Child({ cache, resetCache, updateCache }: Todo) {
       )}
 
       {cache && (
-        <div className="rounded bg-accent text-white">
+        <div className="rounded-sm bg-accent text-white">
           <pre>{JSON.stringify(cache, null, 2)}</pre>
         </div>
       )}

@@ -90,7 +90,7 @@ export function TestYourFocus({ decay, impulse }: Props) {
 
 function Wrap({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex flex-col items-center gap-4 rounded border-2 border-gray-200 p-6 shadow-md dark:border-slate-700">
+    <div className="flex flex-col items-center gap-4 rounded-sm border-2 border-gray-200 p-6 shadow-md dark:border-slate-700">
       {children}
     </div>
   )
@@ -109,7 +109,7 @@ const Meter = React.memo(function Meter({
 }) {
   return (
     <div
-      className="relative w-[50px] rounded border-2 border-gray-300"
+      className="relative w-[50px] rounded-sm border-2 border-gray-300"
       style={{ height }}
     >
       <div

@@ -88,7 +88,7 @@ function Item() {
 ```
 
 <div class="my-4">
-  <div class="rounded bg-accent p-8" />
+  <div class="rounded-sm bg-accent p-8" />
 </div>
 
 Imagine `Item` is any reusable UI. Perhaps it's an `InfoCard` or a `ListRow` in a list. It doesn't really matter _what_ the specifics of `Item` are, we only need to know that it's a _single unit_ of UI for our purposes.
@@ -96,9 +96,9 @@ Imagine `Item` is any reusable UI. Perhaps it's an `InfoCard` or a `ListRow` in 
 Let's say I have many `Item`s next to each other. Let's give them different background colors so it's clear which one is which:
 
 <div class="my-4">
-  <div class="rounded bg-accent p-8" />
-  <div class="rounded bg-pink-500 p-8" />
-  <div class="rounded bg-orange-400 p-8" />
+  <div class="rounded-sm bg-accent p-8" />
+  <div class="rounded-sm bg-pink-500 p-8" />
+  <div class="rounded-sm bg-orange-400 p-8" />
 </div>
 
 Now that I have many `Item`s, it's necessary to space them away from each other. It might be very tempting to add a `margin-bottom` to each one, like so:
@@ -111,17 +111,17 @@ function Item() {
 ```
 
 <div class="my-4">
-  <div class="mb-4 rounded bg-accent p-8" />
-  <div class="mb-4 rounded bg-pink-500 p-8" />
-  <div class="mb-4 rounded bg-orange-400 p-8" />
+  <div class="mb-4 rounded-sm bg-accent p-8" />
+  <div class="mb-4 rounded-sm bg-pink-500 p-8" />
+  <div class="mb-4 rounded-sm bg-orange-400 p-8" />
 </div>
 
 That _looks_ fine, but we need to look at it with more scrutiny. What if we add a `border` around the wrapping element? What are we going to see?
 
-<div class="my-4 rounded border-4 border-lime-400">
-  <div class="mb-4 rounded bg-accent p-8" />
-  <div class="mb-4 rounded bg-pink-500 p-8" />
-  <div class="mb-4 rounded bg-orange-400 p-8" />
+<div class="my-4 rounded-sm border-4 border-lime-400">
+  <div class="mb-4 rounded-sm bg-accent p-8" />
+  <div class="mb-4 rounded-sm bg-pink-500 p-8" />
+  <div class="mb-4 rounded-sm bg-orange-400 p-8" />
 </div>
 
 Oof! We have an extra margin at the bottom.
@@ -138,18 +138,18 @@ function Item({ marginBottom = true }) {
 
 But what about other scenarios? What are you going to do if you have to put your `Item`s into a `Row`:
 
-<div class="my-4 flex rounded border-4 border-lime-400">
-  <div class="mb-4 rounded bg-accent p-8" />
-  <div class="mb-4 rounded bg-pink-500 p-8" />
-  <div class="mb-4 rounded bg-orange-400 p-8" />
+<div class="my-4 flex rounded-sm border-4 border-lime-400">
+  <div class="mb-4 rounded-sm bg-accent p-8" />
+  <div class="mb-4 rounded-sm bg-pink-500 p-8" />
+  <div class="mb-4 rounded-sm bg-orange-400 p-8" />
 </div>
 
 Or a `Grid`?
 
-<div class="my-4 grid grid-cols-2 grid-rows-2 rounded border-4 border-lime-400">
-  <div class="mb-4 rounded bg-accent p-8" />
-  <div class="mb-4 rounded bg-pink-500 p-8" />
-  <div class="mb-4 rounded bg-orange-400 p-8" />
+<div class="my-4 grid grid-cols-2 grid-rows-2 rounded-sm border-4 border-lime-400">
+  <div class="mb-4 rounded-sm bg-accent p-8" />
+  <div class="mb-4 rounded-sm bg-pink-500 p-8" />
+  <div class="mb-4 rounded-sm bg-orange-400 p-8" />
 </div>
 
 Are you going to make boolean props for all the margins? I sure hope
@@ -198,26 +198,26 @@ Regardless of what layout solution you use, whether it's with components with so
 
 After removing the `mb-4` class from our `Item`, we can now wrap our items in another element to do the spacing. For example, our `Stack` looks like this:
 
-<div class="my-4 flex flex-col gap-4 rounded border-4 border-lime-400">
-  <div class="rounded bg-accent p-8" />
-  <div class="rounded bg-pink-500 p-8" />
-  <div class="rounded bg-orange-400 p-8" />
+<div class="my-4 flex flex-col gap-4 rounded-sm border-4 border-lime-400">
+  <div class="rounded-sm bg-accent p-8" />
+  <div class="rounded-sm bg-pink-500 p-8" />
+  <div class="rounded-sm bg-orange-400 p-8" />
 </div>
 
 Our `Row` looks like this:
 
-<div class="my-4 flex gap-4 rounded border-4 border-lime-400">
-  <div class="rounded bg-accent p-8" />
-  <div class="rounded bg-pink-500 p-8" />
-  <div class="rounded bg-orange-400 p-8" />
+<div class="my-4 flex gap-4 rounded-sm border-4 border-lime-400">
+  <div class="rounded-sm bg-accent p-8" />
+  <div class="rounded-sm bg-pink-500 p-8" />
+  <div class="rounded-sm bg-orange-400 p-8" />
 </div>
 
 And our `Grid` looks like this:
 
-<div class="my-4 grid grid-cols-2 grid-rows-2 gap-4 rounded border-4 border-lime-400">
-  <div class="rounded bg-accent p-8" />
-  <div class="rounded bg-pink-500 p-8" />
-  <div class="rounded bg-orange-400 p-8" />
+<div class="my-4 grid grid-cols-2 grid-rows-2 gap-4 rounded-sm border-4 border-lime-400">
+  <div class="rounded-sm bg-accent p-8" />
+  <div class="rounded-sm bg-pink-500 p-8" />
+  <div class="rounded-sm bg-orange-400 p-8" />
 </div>
 
 No matter where we need to put our `Item`, we know we can control how it's laid out in our UI. We've fixed its encapsulation problem and made it more reusable.
