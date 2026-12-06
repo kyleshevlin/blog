@@ -215,7 +215,7 @@ function SignupForm() {
           </div>
 
           <button
-            className="w-full rounded-sm bg-white px-4 py-3.5 font-sans text-lg font-bold uppercase leading-none text-accent shadow-md transition-all hover:bg-gray-100"
+            className="w-full rounded-sm bg-white px-4 py-3.5 font-sans text-lg leading-none font-bold text-accent uppercase shadow-md transition-all hover:bg-gray-100"
             type="submit"
           >
             {getSubmitButtonText()}

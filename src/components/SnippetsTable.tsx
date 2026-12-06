@@ -69,7 +69,7 @@ export function SnippetsTable({ snippets }: Props) {
 
   return (
     <table className="block border-collapse font-sans md:table md:border-4 md:border-gray-100 dark:md:border-gray-800">
-      <thead className="hidden bg-gray-100 dark:bg-gray-800 md:table-header-group">
+      <thead className="hidden bg-gray-100 md:table-header-group dark:bg-gray-800">
         <tr className="block md:table-row">
           {HEADINGS.map(heading => (
             <th

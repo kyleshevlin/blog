@@ -55,7 +55,7 @@ export function SlidingWindowVisual() {
         {beforeWindow.length > 0 &&
           beforeWindow.map(item => <Item key={item}>{item}</Item>)}
 
-        <div className="row -m-2 justify-between gap-4 rounded-sm p-2 outline-solid outline-2 outline-pink-500">
+        <div className="-m-2 row justify-between gap-4 rounded-sm p-2 outline-2 outline-pink-500 outline-solid">
           {inWindow.map(item => (
             <Item key={item}>{item}</Item>
           ))}

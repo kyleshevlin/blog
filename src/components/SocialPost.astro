@@ -57,7 +57,7 @@ const authorWrapProps = authorProfile
     <div class="stack shrink grow gap-4">
       <div>
         <AuthorWrap {...authorWrapProps}>
-          <span class="text-lg font-bold leading-none">{authorName}</span>
+          <span class="text-lg leading-none font-bold">{authorName}</span>
 
           {
             authorHandle && (
@@ -75,7 +75,7 @@ const authorWrapProps = authorProfile
         </AuthorWrap>
 
         <div class="max-w-prose">
-          <div class="whitespace-pre-wrap leading-snug">{trimmed}</div>
+          <div class="leading-snug whitespace-pre-wrap">{trimmed}</div>
         </div>
       </div>
 
