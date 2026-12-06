@@ -27,9 +27,7 @@ const getInitialState = (): State => {
 }
 
 type Action =
-  | { type: 'SHUFFLE' }
-  | { type: 'TOGGLE_SORTING' }
-  | { type: 'TICK' }
+  { type: 'SHUFFLE' } | { type: 'TOGGLE_SORTING' } | { type: 'TICK' }
 
 function reducer(state: State, action: Action): State {
   switch (action.type) {
