@@ -46,7 +46,7 @@
     "@typescript-eslint/parser": "^6.19.0",
     "@xstate/react": "^3.2.2",
     "astro": "^7.4.14",
-    "firebase": "^9.23.0",
+    "firebase": "^13.4.0",
     "lodash.debounce": "^4.0.8",
     "markdown-it": "^14.0.0",
     "nanostores": "^0.9.5",
@@ -76,5 +76,9 @@
     "prettier-plugin-astro": "^0.12.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "vitest": "^5.1.2"
+  },
+  "//": "overrides: firebase pins @grpc/grpc-js ~1.9 via @firebase/firestore, which has advisories fixed in 1.13.6. We never load Firestore (only firebase/app and firebase/database), so forcing a newer grpc-js is safe and clears the alert.",
+  "overrides": {
+    "@grpc/grpc-js": "^1.13.6"
   }
 }
