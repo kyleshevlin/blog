@@ -24,7 +24,7 @@ const { relatedPosts, newerPost, olderPost } = Astro.props
         <ul class="flex flex-col gap-2">
           {relatedPosts.map(post => (
             <li>
-              <Link href={`/${post.slug}`}>
+              <Link href={`/${post.id}`}>
                 <span set:html={post.data.title} />
               </Link>
             </li>
@@ -38,7 +38,7 @@ const { relatedPosts, newerPost, olderPost } = Astro.props
     newerPost && (
       <div>
         <span class="font-bold">Newer Post:</span>
-        <Link href={`/${newerPost.slug}`}>
+        <Link href={`/${newerPost.id}`}>
           <span set:html={newerPost.data.title} />
         </Link>
       </div>
@@ -49,7 +49,7 @@ const { relatedPosts, newerPost, olderPost } = Astro.props
     olderPost && (
       <div>
         <span class="font-bold">Older Post:</span>
-        <Link href={`/${olderPost.slug}`}>
+        <Link href={`/${olderPost.id}`}>
           <span set:html={olderPost.data.title} />
         </Link>
       </div>

@@ -73,9 +73,9 @@ export function AllPostsList({ posts }: { posts: CollectionEntry<'posts'>[] }) {
 
               return (
                 <a
-                  key={post.slug}
+                  key={post.id}
                   className="stack block gap-2 p-4 transition-colors hover:bg-gray-100  dark:hover:bg-gray-800"
-                  href={`/${post.slug}`}
+                  href={`/${post.id}`}
                 >
                   <div className="font-sans text-accent">
                     <HighlightedHTML

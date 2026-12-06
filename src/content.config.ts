@@ -1,7 +1,8 @@
+import { glob } from 'astro/loaders'
 import { defineCollection, z } from 'astro:content'
 
 const coursesCollection = defineCollection({
-  type: 'data',
+  loader: glob({ base: './src/content/courses', pattern: '*.json' }),
   schema: z.object({
     date: z.string().datetime(),
     description: z.string(),
@@ -13,7 +14,7 @@ const coursesCollection = defineCollection({
 })
 
 const postsCollection = defineCollection({
-  type: 'content',
+  loader: glob({ base: './src/content/posts', pattern: '**/index.mdx' }),
   schema: z.object({
     coverImage: z.string().optional(),
     date: z.string().datetime(),
@@ -28,7 +29,7 @@ const postsCollection = defineCollection({
 })
 
 const snippetCollection = defineCollection({
-  type: 'content',
+  loader: glob({ base: './src/content/snippets', pattern: '*.mdx' }),
   schema: z.object({
     category: z.string(),
     description: z.string(),

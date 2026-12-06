@@ -91,9 +91,9 @@ export function SnippetsTable({ snippets }: Props) {
           const { category, description, name } = entry.data
 
           return (
-            <tr key={entry.slug} className="block md:table-row">
+            <tr key={entry.id} className="block md:table-row">
               <td className="block border-gray-100 md:table-cell md:border-4 md:p-4 dark:md:border-gray-800">
-                <a className="text-accent" href={`/snippets/${entry.slug}`}>
+                <a className="text-accent" href={`/snippets/${entry.id}`}>
                   {name}
                 </a>
               </td>

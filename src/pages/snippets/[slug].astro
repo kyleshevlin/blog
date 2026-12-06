@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro'
-import { getCollection, type CollectionEntry } from 'astro:content'
+import { getCollection, render, type CollectionEntry } from 'astro:content'
 import Blockquote from '../../components/Blockquote.astro'
 import Content from '../../components/Content.astro'
 import EditLink from '../../components/EditLink.astro'
@@ -27,7 +27,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
   const snippetEntries = await getCollection('snippets')
 
   return snippetEntries.map(entry => ({
-    params: { slug: entry.slug },
+    params: { slug: entry.id },
     props: { entry },
   }))
 }
@@ -38,9 +38,9 @@ interface Props {
 
 const { entry } = Astro.props
 const { name } = entry.data
-const { Content: PostContent } = await entry.render()
+const { Content: PostContent } = await render(entry)
 
-const formattedSlug = `snippets---${entry.slug}`
+const formattedSlug = `snippets---${entry.id}`
 ---
 
 <Standard title={`${name} | Snippets | Kyle Shevlin`}>
@@ -53,7 +53,7 @@ const formattedSlug = `snippets---${entry.slug}`
 
             <div class="flex flex-wrap items-baseline justify-between gap-4">
               <PageHeading>{name}</PageHeading>
-              <EditLink filePath={`/content/snippets/${entry.id}`} />
+              <EditLink filePath={entry.filePath} />
             </div>
           </div>
 

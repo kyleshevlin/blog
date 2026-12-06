@@ -8,7 +8,7 @@ interface Props {
 }
 
 const { post } = Astro.props
-const { slug, data } = post
+const { data, id: slug } = post
 const { title, subtitle, excerpt, description, tags } = data
 ---
 
