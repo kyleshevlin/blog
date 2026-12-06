@@ -46,7 +46,7 @@
     "@typescript-eslint/parser": "^6.19.0",
     "@xstate/react": "^3.2.2",
     "astro": "^7.4.14",
-    "firebase": "^9.23.0",
+    "firebase": "^13.4.0",
     "lodash.debounce": "^4.0.8",
     "markdown-it": "^14.0.0",
     "nanostores": "^0.9.5",
