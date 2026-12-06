@@ -5,7 +5,7 @@ import { isEmail } from '../utils'
 
 export function NewsletterSignup() {
   return (
-    <div className="rounded bg-gradient-to-br from-rose-500 via-pink-500 to-accent p-8 text-white shadow-md xl:p-10">
+    <div className="rounded-sm bg-linear-to-br from-rose-500 via-pink-500 to-accent p-8 text-white shadow-md xl:p-10">
       <div className="flex flex-col gap-4 xl:gap-6">
         <div className="font-sans text-2xl leading-none xl:text-3xl">
           Sign up for my newsletter
@@ -164,7 +164,7 @@ function SignupForm() {
 
   if (state.matches('success')) {
     return (
-      <div className="rounded bg-white p-4 font-sans text-black">
+      <div className="rounded-sm bg-white p-4 font-sans text-black">
         Thank you for subscribing to the newslettter. I appreciate it. Please
         check your inbox to confirm your subscription.
       </div>
@@ -215,7 +215,7 @@ function SignupForm() {
           </div>
 
           <button
-            className="w-full rounded bg-white px-4 py-3.5 font-sans text-lg font-bold uppercase leading-none text-accent shadow-md transition-all hover:bg-gray-100"
+            className="w-full rounded-sm bg-white px-4 py-3.5 font-sans text-lg leading-none font-bold text-accent uppercase shadow-md transition-all hover:bg-gray-100"
             type="submit"
           >
             {getSubmitButtonText()}
@@ -249,7 +249,7 @@ function Dots() {
 
 function ErrorWrap({ children }: { children: React.ReactNode }) {
   return (
-    <div className="rounded bg-white/90 p-4 font-sans text-lg text-red-500 shadow-md">
+    <div className="rounded-sm bg-white/90 p-4 font-sans text-lg text-red-500 shadow-md">
       {children}
     </div>
   )
@@ -277,7 +277,7 @@ function ControlledInputBox({
       <label htmlFor={name}>
         <div className="mb-2 text-xl">{label}</div>
         <input
-          className="w-full rounded border-0 bg-white p-2 font-sans text-black placeholder:text-gray-300"
+          className="w-full rounded-sm border-0 bg-white p-2 font-sans text-black placeholder:text-gray-300"
           id={name}
           name={name}
           onChange={onChange}

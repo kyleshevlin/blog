@@ -19,7 +19,7 @@ const { courseNickname, showCourseAds = true } = Astro.props
     the tab order, so suppressing the outline is safe.
   */
   }
-  <main class="focus:outline-none" id={MAIN_CONTENT_ID} tabindex="-1">
+  <main class="focus:outline-hidden" id={MAIN_CONTENT_ID} tabindex="-1">
     <slot />
   </main>
 

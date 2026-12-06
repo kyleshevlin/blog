@@ -17,7 +17,7 @@ export function Custom1() {
           {ITEMS.map((item, idx) => (
             <div
               key={item.value}
-              className={`border-b-2 border-r-2 ${idx === 0 && 'border-l-2'} border-black dark:border-gray-700`}
+              className={`border-r-2 border-b-2 ${idx === 0 && 'border-l-2'} border-black dark:border-gray-700`}
             >
               <Tabs.Trigger value={item.value}>
                 {isSelected => (

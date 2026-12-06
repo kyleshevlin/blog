@@ -51,7 +51,7 @@ const { entries, title } = Astro.props
             <li>
               <a
                 class="text-accent hover:text-accent-dark"
-                href={`/${entry.slug}`}
+                href={`/${entry.id}`}
               >
                 <span set:html={entry.data.title} />
               </a>

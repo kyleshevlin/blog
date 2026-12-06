@@ -9,7 +9,7 @@ export function Tabs({ items = [] }: { items?: typeof ITEMS }) {
           {items.map((item, idx) => {
             return (
               <div
-                className={`border-r-2 border-t-2 border-black dark:border-gray-700 ${idx === 0 && 'border-l-2'}`}
+                className={`border-t-2 border-r-2 border-black dark:border-gray-700 ${idx === 0 && 'border-l-2'}`}
                 key={item.value}
               >
                 <Tabs.Trigger value={item.value}>

@@ -11,13 +11,13 @@ export const getStaticPaths: GetStaticPaths = async () => {
   const postsSorted = postsEntries.toSorted(byEntryDate)
 
   return postsSorted.map((entry, idx) => ({
-    params: { slug: entry.slug },
+    params: { slug: entry.id },
     props: {
       entry,
       newerPost: postsSorted[idx - 1],
       olderPost: postsSorted[idx + 1],
       relatedPosts: postsSorted.filter(post =>
-        entry.data.relatedPostsSlugs?.includes(post.slug),
+        entry.data.relatedPostsSlugs?.includes(post.id),
       ),
     },
   }))

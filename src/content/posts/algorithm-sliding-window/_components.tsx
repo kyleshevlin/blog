@@ -55,7 +55,7 @@ export function SlidingWindowVisual() {
         {beforeWindow.length > 0 &&
           beforeWindow.map(item => <Item key={item}>{item}</Item>)}
 
-        <div className="row -m-2 justify-between gap-4 rounded p-2 outline outline-2 outline-pink-500">
+        <div className="-m-2 row justify-between gap-4 rounded-sm p-2 outline-2 outline-pink-500 outline-solid">
           {inWindow.map(item => (
             <Item key={item}>{item}</Item>
           ))}
@@ -72,7 +72,7 @@ export function SlidingWindowVisual() {
 
 function Item({ children }: { children: React.ReactNode }) {
   return (
-    <div className="stack h-8 w-8 items-center justify-center rounded bg-accent font-mono leading-none text-white md:h-16 md:w-16">
+    <div className="stack h-8 w-8 items-center justify-center rounded-sm bg-accent font-mono leading-none text-white md:h-16 md:w-16">
       <ShiftBy y={1}>{children}</ShiftBy>
     </div>
   )

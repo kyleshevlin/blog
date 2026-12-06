@@ -11,20 +11,18 @@ export async function GET(context) {
   const sortedPosts = postEntries.toSorted(byEntryDate)
 
   const items = sortedPosts.map(post => {
-    const { body, data, slug } = post
+    const { body = '', data, id } = post
     const { date, description, title, tags } = data
 
     return {
       title,
       pubDate: date,
       description,
-      link: slug,
+      link: id,
       content: sanitizeHtml(markdownParser.render(body)),
       categories: tags,
     }
   })
-
-  console.log(context)
 
   return rss({
     title: "Kyle Shevlin's Blog RSS Feed",

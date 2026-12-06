@@ -1,5 +1,5 @@
 ---
-import type { CollectionEntry } from 'astro:content'
+import { render, type CollectionEntry } from 'astro:content'
 import EggheadEmbed from '../components/EggheadEmbed.astro'
 import Gif from '../components/Gif.astro'
 import Marker from '../components/Marker.astro'
@@ -32,10 +32,10 @@ interface Props {
 }
 
 const { entry, newerPost, olderPost, relatedPosts } = Astro.props
-const { slug } = entry
+const { id: slug } = entry
 const { coverImage, date, subtitle, title, tags = [] } = entry.data
 const formattedDate = formatPostDate(date)
-const { Content: PostContent } = await entry.render()
+const { Content: PostContent } = await render(entry)
 ---
 
 <div class="flex flex-col gap-8">
@@ -73,7 +73,7 @@ const { Content: PostContent } = await entry.render()
           }
         </div>
 
-        <EditLink filePath={`/content/posts/${entry.id}`} />
+        <EditLink filePath={entry.filePath} />
       </div>
 
       <PostContent

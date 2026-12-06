@@ -27,9 +27,7 @@ const getInitialState = (): State => {
 }
 
 type Action =
-  | { type: 'SHUFFLE' }
-  | { type: 'TOGGLE_SORTING' }
-  | { type: 'TICK' }
+  { type: 'SHUFFLE' } | { type: 'TOGGLE_SORTING' } | { type: 'TICK' }
 
 function reducer(state: State, action: Action): State {
   switch (action.type) {
@@ -96,14 +94,14 @@ export function BubbleSortVisual({ fps = 15 }: { fps?: number }) {
   }, [fps, playState, tick])
 
   return (
-    <div className="flex flex-col gap-8 rounded border-2 border-gray-200 p-4">
+    <div className="flex flex-col gap-8 rounded-sm border-2 border-gray-200 p-4">
       <div className="flex items-baseline justify-between">
         <div className="font-sans">
           <div>Comparisons: {count}</div>
 
           <div className="flex items-baseline gap-2">
             <div>idx</div>
-            <div className="h-3 w-3 rounded-sm bg-contra" />
+            <div className="h-3 w-3 rounded-xs bg-contra" />
           </div>
         </div>
 

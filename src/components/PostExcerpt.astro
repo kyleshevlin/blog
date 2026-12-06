@@ -8,7 +8,7 @@ interface Props {
 }
 
 const { post } = Astro.props
-const { slug, data } = post
+const { data, id: slug } = post
 const { title, subtitle, excerpt, description, tags } = data
 ---
 
@@ -36,7 +36,7 @@ const { title, subtitle, excerpt, description, tags } = data
   <div class="flex items-baseline gap-4 md:gap-8">
     <div class="shrink-0">
       <a
-        class="inline-block rounded bg-accent px-4 py-2 font-sans text-sm leading-none text-white shadow-md transition-colors hover:bg-accent-dark"
+        class="inline-block rounded-sm bg-accent px-4 py-2 font-sans text-sm leading-none text-white shadow-md transition-colors hover:bg-accent-dark"
         href={`/${slug}`}
       >
         Read more

@@ -33,19 +33,19 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@astrojs/check": "^0.4.1",
-    "@astrojs/mdx": "^2.0.4",
-    "@astrojs/react": "^3.0.9",
-    "@astrojs/rss": "^4.0.2",
-    "@astrojs/sitemap": "^3.2.1",
-    "@astrojs/tailwind": "^5.1.0",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/react": "^7.1.9",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@kyleshevlin/layout": "^0.6.0",
     "@nanostores/react": "^0.7.1",
-    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@typescript-eslint/eslint-plugin": "^6.19.0",
     "@typescript-eslint/parser": "^6.19.0",
     "@xstate/react": "^3.2.2",
-    "astro": "^4.1.2",
+    "astro": "^7.4.14",
     "firebase": "^9.23.0",
     "lodash.debounce": "^4.0.8",
     "markdown-it": "^14.0.0",
@@ -54,8 +54,8 @@
     "react-dom": "^18.2.0",
     "react-generate-context": "^4.0.0",
     "sanitize-html": "^2.12.1",
-    "tailwindcss": "^3.4.1",
-    "typescript": "^5.3.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9",
     "xstate": "^4.38.3"
   },
   "devDependencies": {
@@ -64,6 +64,7 @@
     "@types/lodash.debounce": "^4.0.9",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^8.56.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-astro": "^0.31.2",
@@ -73,7 +74,7 @@
     "jsdom": "^24.1.1",
     "prettier": "^3.2.1",
     "prettier-plugin-astro": "^0.12.3",
-    "prettier-plugin-tailwindcss": "^0.5.11",
-    "vitest": "^1.2.1"
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "vitest": "^5.1.2"
   }
 }

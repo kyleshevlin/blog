@@ -13,5 +13,4 @@ export type AdvancedState = BaseState & {
 }
 
 export type Action =
-  | { type: 'RESET' }
-  | { type: 'CLICK'; payload: { x: number; y: number } }
+  { type: 'RESET' } | { type: 'CLICK'; payload: { x: number; y: number } }

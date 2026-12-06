@@ -69,7 +69,7 @@ export function SnippetsTable({ snippets }: Props) {
 
   return (
     <table className="block border-collapse font-sans md:table md:border-4 md:border-gray-100 dark:md:border-gray-800">
-      <thead className="hidden bg-gray-100 dark:bg-gray-800 md:table-header-group">
+      <thead className="hidden bg-gray-100 md:table-header-group dark:bg-gray-800">
         <tr className="block md:table-row">
           {HEADINGS.map(heading => (
             <th
@@ -91,9 +91,9 @@ export function SnippetsTable({ snippets }: Props) {
           const { category, description, name } = entry.data
 
           return (
-            <tr key={entry.slug} className="block md:table-row">
+            <tr key={entry.id} className="block md:table-row">
               <td className="block border-gray-100 md:table-cell md:border-4 md:p-4 dark:md:border-gray-800">
-                <a className="text-accent" href={`/snippets/${entry.slug}`}>
+                <a className="text-accent" href={`/snippets/${entry.id}`}>
                   {name}
                 </a>
               </td>

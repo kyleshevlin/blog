@@ -107,7 +107,7 @@ export default function GameOfLife() {
                 <button
                   key={colIdx}
                   onClick={handleCellClick(rowIdx, colIdx)}
-                  className={`${cellState ? 'bg-accent' : 'bg-gray-300'} m-1 h-4 w-4 rounded-sm transition-all sm:h-5 sm:w-5`}
+                  className={`${cellState ? 'bg-accent' : 'bg-gray-300'} m-1 h-4 w-4 rounded-xs transition-all sm:h-5 sm:w-5`}
                   type="button"
                 />
               ))}

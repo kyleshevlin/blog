@@ -8,7 +8,7 @@ type Person = {
 
 export function Profile({ name, location }: Person) {
   return (
-    <div className="rounded bg-white p-4 dark:bg-gray-900">
+    <div className="rounded-sm bg-white p-4 dark:bg-gray-900">
       <div className="text-lg font-bold">{name}</div>
       <div className="font-sans">{location}</div>
     </div>
@@ -29,7 +29,7 @@ const randomRGBA = () => {
 function RandomProfile({ name, location }: Person) {
   return (
     <div
-      className="rounded p-4"
+      className="rounded-sm p-4"
       style={{
         backgroundColor: randomRGBA(),
       }}
@@ -65,7 +65,7 @@ function ObjectProfile({ person }: { person: Person }) {
 
   return (
     <div
-      className="rounded p-4"
+      className="rounded-sm p-4"
       style={{
         backgroundColor: randomRGBA(),
       }}

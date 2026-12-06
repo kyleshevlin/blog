@@ -48,7 +48,7 @@ export function OurInput({
         </label>
 
         <input
-          className="block w-full rounded border-2 border-gray-300 p-2 leading-none  text-black"
+          className="block w-full rounded-sm border-2 border-gray-300 p-2 leading-none text-black"
           id={id}
           required={required}
           type="text"

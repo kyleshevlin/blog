@@ -35,7 +35,7 @@ export function Input({
       </span>
       <input
         {...rest}
-        className={`${type !== 'range' && 'px-2 py-1'} rounded border-2 border-gray-300 bg-white font-serif text-black`}
+        className={`${type !== 'range' && 'px-2 py-1'} rounded-sm border-2 border-gray-300 bg-white font-serif text-black`}
         id={label}
         onChange={onChange}
         type={type}

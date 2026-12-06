@@ -172,7 +172,7 @@ function Spirograph() {
   }, [radius1, radius2, ratio])
 
   return (
-    <div className="overflow-hidden rounded border-2 border-gray-300 dark:border-gray-700">
+    <div className="overflow-hidden rounded-sm border-2 border-gray-300 dark:border-gray-700">
       <canvas ref={canvasRef} width={WIDTH} height={HEIGHT} />
     </div>
   )

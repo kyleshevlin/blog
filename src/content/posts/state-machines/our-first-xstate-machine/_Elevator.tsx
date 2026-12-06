@@ -75,7 +75,7 @@ export function Elevator() {
           style={{ top: position }}
         >
           <div className="w-4"></div>
-          <div className="h-full w-[1px] bg-black" />
+          <div className="h-full w-px bg-black" />
           <div className="w-4"></div>
         </div>
       </div>

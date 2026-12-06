@@ -3,7 +3,7 @@ import { randomRGB } from '../../../utils'
 export function Box() {
   return (
     <div
-      className="h-16 rounded"
+      className="h-16 rounded-sm"
       style={{
         backgroundColor: randomRGB(),
       }}
