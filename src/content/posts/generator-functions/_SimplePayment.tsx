@@ -37,7 +37,6 @@ function* makePayment(principal: number, rate: number, payment: number) {
 
     if (endWith < 0) {
       endWith = 0
-      remaining = 0
 
       return {
         beginWith,

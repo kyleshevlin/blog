@@ -59,6 +59,7 @@ async function postNewSubscriber({
     console.error(error)
     throw new Error(
       'Something went wrong while attempting to subscribe you to the newsletter',
+      { cause: error },
     )
   }
 }
