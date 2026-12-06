@@ -151,7 +151,7 @@ type YieldedTuple = [number[], number, number]
 
 function* bubbleSort(items: number[]): Generator<YieldedTuple, YieldedTuple> {
   let count = 0
-  let swapped = false
+  let swapped: boolean
 
   // A perfectly sorted list needs to be looped through once
   // to verify it's sorted

@@ -8,6 +8,8 @@
   window.dataLayer = window.dataLayer || []
 
   function gtag() {
+    // gtag requires the actual `arguments` object, so rest params would break it
+    // eslint-disable-next-line prefer-rest-params
     window.dataLayer.push(arguments)
   }
 
@@ -20,6 +22,8 @@
   ;(function (w, d, s, l, i) {
     w[l] = w[l] || []
     w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
+    // Vendor-provided GTM snippet, kept verbatim
+    // eslint-disable-next-line no-var
     var f = d.getElementsByTagName(s)[0],
       j = d.createElement(s),
       dl = l != 'dataLayer' ? '&l=' + l : ''
