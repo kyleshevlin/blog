@@ -74,7 +74,7 @@ export function AllPostsList({ posts }: { posts: CollectionEntry<'posts'>[] }) {
               return (
                 <a
                   key={post.id}
-                  className="stack block gap-2 p-4 transition-colors hover:bg-gray-100  dark:hover:bg-gray-800"
+                  className="stack block gap-2 p-4 transition-colors hover:bg-gray-100 dark:hover:bg-gray-800"
                   href={`/${post.id}`}
                 >
                   <div className="font-sans text-accent">
@@ -98,7 +98,7 @@ export function AllPostsList({ posts }: { posts: CollectionEntry<'posts'>[] }) {
                     className="text-gray-700 dark:text-gray-200"
                   />
 
-                  {post.data.tags?.length && (
+                  {(post.data.tags?.length ?? 0) > 0 && (
                     <div className="flex items-center gap-4 pt-2 font-sans">
                       <span className="text-gray-300">
                         <ShiftBy y={2}>
@@ -106,7 +106,7 @@ export function AllPostsList({ posts }: { posts: CollectionEntry<'posts'>[] }) {
                         </ShiftBy>
                       </span>
 
-                      {post.data.tags.map((tag: string) => (
+                      {post.data.tags?.map((tag: string) => (
                         <HighlightedHTML key={tag} html={tag} search={search} />
                       ))}
                     </div>
