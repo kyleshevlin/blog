@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # A limit of 0 disables routine version-update PRs while still allowing
+    # security-update PRs, which are governed by the repo's security settings
+    open-pull-requests-limit: 0
+    groups:
+      # Without grouping, Dependabot opens one PR per vulnerable package, and
+      # each merge conflicts the rest via package-lock.json
+      security:
+        applies-to: security-updates
+        patterns:
+          - '*'
