@@ -1,20 +1,15 @@
 ---
+import { getExternalLinkProps } from '../utils'
+
 type Props = {
   href: string
 }
 
-const EXTERNAL_HREF = /^https?:\/\//
-
 const { href } = Astro.props
-
-const additionalProps: Partial<Pick<HTMLAnchorElement, 'rel' | 'target'>> =
-  EXTERNAL_HREF.test(href)
-    ? { rel: 'noopener noreferrer', target: '_blank' }
-    : {}
 ---
 
 <a
   class="text-accent underline transition-all hover:bg-accent hover:text-white"
   href={href}
-  {...additionalProps}><slot /></a
+  {...getExternalLinkProps(href)}><slot /></a
 >

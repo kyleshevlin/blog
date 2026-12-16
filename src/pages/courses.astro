@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content'
 import Content from '../components/Content.astro'
 import Link from '../components/Link.astro'
+import LinkButton from '../components/LinkButton.astro'
 import PageHeading from '../components/PageHeading.astro'
 import Prose from '../components/Prose.astro'
 import Standard from '../layouts/Standard.astro'
@@ -44,14 +45,7 @@ const courses = coursesEntries.toSorted(byEntryDate)
                   <div>{description}</div>
 
                   <div>
-                    <a
-                      class="inline-block rounded-sm bg-accent px-4 py-2 font-sans leading-none text-white shadow-md hover:bg-accent-dark"
-                      href={url}
-                      rel="noreferrer"
-                      target="_blank"
-                    >
-                      View the course
-                    </a>
+                    <LinkButton href={url}>View the course</LinkButton>
                   </div>
                 </div>
               </div>

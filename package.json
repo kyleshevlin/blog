@@ -16,6 +16,7 @@
   "scripts": {
     "astro": "astro",
     "build": "astro check && astro build",
+    "buildResumePdf": "node ./scripts/buildResumePdf.js",
     "check": "astro check",
     "dev": "astro dev",
     "eslint": "eslint \"./src/**/*.{js,jsx,ts,tsx,astro}\" --no-error-on-unmatched-pattern",

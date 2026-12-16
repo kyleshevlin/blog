@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content'
+import LinkButton from './LinkButton.astro'
 
 interface Props {
   courseNickname?: string
@@ -44,14 +45,7 @@ const { logo, title, url } = course.data
     </div>
 
     <div class="flex">
-      <a
-        class="rounded-sm bg-accent px-4 py-2 leading-none text-white shadow-md transition-colors hover:bg-accent-dark"
-        href={url}
-        rel="noreferrer"
-        target="_blank"
-      >
-        View the course
-      </a>
+      <LinkButton href={url}>View the course</LinkButton>
     </div>
   </div>
 </div>

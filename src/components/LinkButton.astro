@@ -1,0 +1,22 @@
+---
+import type { HTMLAttributes } from 'astro/types'
+import { getExternalLinkProps } from '../utils'
+import ShiftBy from './ShiftBy.astro'
+
+type Props = Omit<HTMLAttributes<'a'>, 'class'> & {
+  href: string
+}
+
+const { href, ...rest } = Astro.props
+---
+
+<a
+  class="relative inline-block rounded-sm bg-accent px-4 py-2 font-sans leading-none text-white shadow-md transition-all hover:bg-accent-dark active:top-px"
+  href={href}
+  {...getExternalLinkProps(href)}
+  {...rest}
+>
+  <ShiftBy y={-2}>
+    <slot />
+  </ShiftBy>
+</a>

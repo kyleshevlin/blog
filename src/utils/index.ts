@@ -119,3 +119,13 @@ export function toHSLA(
 export function toImageSrc(source: ImageSource) {
   return typeof source === 'string' ? source : source.src
 }
+
+const EXTERNAL_HREF = /^https?:\/\//
+
+export function getExternalLinkProps(
+  href: string,
+): Partial<Pick<HTMLAnchorElement, 'rel' | 'target'>> {
+  if (!EXTERNAL_HREF.test(href)) return {}
+
+  return { rel: 'noopener noreferrer', target: '_blank' }
+}
