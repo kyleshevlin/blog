@@ -4,11 +4,15 @@
  * cascade order relative to per-component variants like `disabled:`.
  */
 const BUTTON_SURFACE =
-  'rounded-sm bg-accent text-white shadow-md transition-all hover:bg-accent-dark'
+  'origin-bottom rounded-md bg-accent text-white inset-shadow-[0_-2px_1px_var(--color-accent-dark),0_2px_1px_var(--color-accent-light)] transition-all hover:bg-accent-dark active:scale-[97%]'
+
+const BUTTON_PRESSABLE = `${BUTTON_SURFACE} relative font-sans leading-none`
 
 export const BUTTON_CLASSES = {
+  /** Square, pressable button for a lone icon, used by `ThemeToggle` */
+  icon: `${BUTTON_PRESSABLE} p-2`,
   /** Compact, pressable button used by `Button` and `LinkButton` */
-  pressable: `${BUTTON_SURFACE} relative px-4 py-2 font-sans leading-none active:top-px`,
-  /** Color, shape and hover treatment shared by every button-like element */
+  pressable: `${BUTTON_PRESSABLE} px-4 py-2`,
+  /** Color, shape, hover and press treatment shared by every button-like element */
   surface: BUTTON_SURFACE,
 }

@@ -21,7 +21,7 @@ export function Button({
 }: ButtonProps) {
   return (
     <button
-      className={`${BUTTON_CLASSES.pressable} disabled:bg-gray-300 ${className}`}
+      className={`${BUTTON_CLASSES.pressable} disabled:bg-gray-300 disabled:inset-shadow-none ${className}`}
       disabled={disabled}
       type={type}
       onClick={onClick}

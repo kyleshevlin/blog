@@ -1,11 +1,12 @@
 ---
 import Moon from '../icons/Moon.astro'
 import Sun from '../icons/Sun.astro'
+import { BUTTON_CLASSES } from '../styles/buttons'
 ---
 
 <button
   aria-label="Toggle theme"
-  class="relative rounded-sm bg-accent p-2 font-sans text-sm leading-none text-white shadow-md hover:bg-accent-dark active:top-px"
+  class:list={[BUTTON_CLASSES.icon, 'text-sm']}
   id="theme-toggle"
   title="Toggle theme"
 >
