@@ -1,4 +1,5 @@
 import React from 'react'
+import { BUTTON_CLASSES } from '../styles/buttons'
 
 interface ButtonProps {
   children: React.ReactNode
@@ -20,7 +21,7 @@ export function Button({
 }: ButtonProps) {
   return (
     <button
-      className={`relative rounded-sm bg-accent px-4 py-2 font-sans leading-none text-white shadow-md transition-all hover:bg-accent-dark active:top-px disabled:bg-gray-300 ${className}`}
+      className={`${BUTTON_CLASSES.pressable} disabled:bg-gray-300 ${className}`}
       disabled={disabled}
       type={type}
       onClick={onClick}

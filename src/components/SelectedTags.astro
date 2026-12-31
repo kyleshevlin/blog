@@ -1,4 +1,6 @@
 ---
+import { BUTTON_CLASSES } from '../styles/buttons'
+
 const TAGS = [
   { to: 'react', label: 'React' },
   { to: 'state-machines', label: 'State Machines' },
@@ -20,7 +22,10 @@ const TAGS = [
     {
       TAGS.map(tag => (
         <a
-          class="flex items-center justify-center rounded-sm bg-accent p-6 text-center text-white shadow-md transition-all hover:bg-accent-dark"
+          class:list={[
+            BUTTON_CLASSES.surface,
+            'flex items-center justify-center p-6 text-center',
+          ]}
           href={`/tags/${tag.to}`}
         >
           <span class="font-sans text-xl">{tag.label}</span>

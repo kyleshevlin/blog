@@ -1,5 +1,6 @@
 ---
 import type { HTMLAttributes } from 'astro/types'
+import { BUTTON_CLASSES } from '../styles/buttons'
 import { getExternalLinkProps } from '../utils'
 import ShiftBy from './ShiftBy.astro'
 
@@ -11,7 +12,7 @@ const { href, ...rest } = Astro.props
 ---
 
 <a
-  class="relative inline-block rounded-sm bg-accent px-4 py-2 font-sans leading-none text-white shadow-md transition-all hover:bg-accent-dark active:top-px"
+  class:list={[BUTTON_CLASSES.pressable, 'inline-block']}
   href={href}
   {...getExternalLinkProps(href)}
   {...rest}
